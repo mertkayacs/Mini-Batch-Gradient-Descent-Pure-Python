@@ -35,6 +35,10 @@
 
 Mini-Batch Gradient Descent fits a polynomial to a dataset with a training loop written by hand, as coursework in 2020. It reads a CSV and a one-line model definition, shuffles and splits the data 80/20, fits the weights and prints the final test MSE. A generator script writes a matching dataset and model file so you can try it straight away. Its sole dependency is pandas, used for reading the CSV.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Mini-Batch-Gradient-Descent-Pure-Python/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Mini-Batch-Gradient-Descent-Pure-Python" alt="Avatars of the people who contributed to Mini-Batch Gradient Descent"></a>
+</p>
+
 ---
 
 ## Why Mini-Batch Gradient Descent
