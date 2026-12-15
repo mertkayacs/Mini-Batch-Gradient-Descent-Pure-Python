@@ -41,6 +41,14 @@ Mini-Batch Gradient Descent fits a polynomial to a dataset with a training loop 
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Mini-Batch-Gradient-Descent-Pure-Python)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Mini-Batch-Gradient-Descent-Pure-Python"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why Mini-Batch Gradient Descent
 
 The code stays short enough to follow the algorithm line by line.
@@ -148,3 +156,7 @@ If Mini-Batch Gradient Descent is useful to you, a ⭐ helps other people find i
 [MIT](LICENSE). Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/Mini-Batch-Gradient-Descent-Pure-Python.svg?view=today-total&style=flat-square&label=views&color=B5573A&labelColor=1E2A38)](https://github.com/mertkayacs/Mini-Batch-Gradient-Descent-Pure-Python)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Mini-Batch-Gradient-Descent-Pure-Python) and see your company or product here.</sub>
